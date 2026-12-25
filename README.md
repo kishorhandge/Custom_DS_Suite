@@ -5,7 +5,7 @@ It contains 279 manually implemented functions and provides common linear data s
 The project focuses on understanding memory management, pointer manipulation, and generic programming by implementing everything from scratch.
 
 Features:
-
+ 
 Template-based generic design
 279 manually implemented functions 
 Dynamic Array
